@@ -1,0 +1,65 @@
+{
+  "name": "@nebutra/collab",
+  "version": "0.2.3",
+  "description": "Multi-tenant, transport-agnostic real-time collaborative sync layer: tenant-partitioned CRDT rooms (Yjs) with pluggable snapshot store + transport seams",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "nebutra": {
+    "featureId": "collab",
+    "category": "integrations",
+    "summary": "Tenant-partitioned CRDT room manager (Yjs) with pluggable store + transport seams"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nebutra/capability-kit": "file:./vendor/nebutra__capability-kit",
+    "@nebutra/tenant-store": "file:./vendor/nebutra__tenant-store",
+    "yjs": "^13.6.30"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@vitest/coverage-v8": "^4.0.18",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "homepage": "https://github.com/Nebutra/collab#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nebutra/collab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nebutra/collab/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "nebutraMirror": {
+    "sourceRepository": "Nebutra/Nebutra-Sailor",
+    "sourceDirectory": "packages/integrations/collab",
+    "sourcePackage": "@nebutra/collab",
+    "sourceSha": "4b74c1b5066ddd955515f5c0c820982d9e63ee3b",
+    "canonicalSource": "monorepo"
+  },
+  "packageManager": "pnpm@10.32.1"
+}
